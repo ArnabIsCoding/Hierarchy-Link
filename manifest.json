@@ -1,0 +1,10 @@
+{
+	"id": "hierarchy-linker",
+	"name": "hl Hierarchy Link",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Creates a file hierarchy from an indented list, adding backlinks to parent notes.",
+	"author": "arnabiscoding",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
